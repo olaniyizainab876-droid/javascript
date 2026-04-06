@@ -1,0 +1,8 @@
+{
+     "name":"zainab",
+     "age":16,
+     "location":{
+          "address":"27 eko street"
+     },
+     "fruits":["apple","banana"]
+}

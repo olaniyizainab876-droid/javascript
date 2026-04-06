@@ -1,0 +1,78 @@
+body{
+     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+     background:linear-gradient();
+     margin: 0;
+     padding: 0;
+}
+
+.todo{
+     width:400px ;
+     margin:60px auto;
+     background: white;
+     padding: 25px;
+     border-radius: 12px;
+     box-shadow: 0 10px 25px rgb(0, 0, 0,0.2);
+}
+
+h1{
+     text-align: center;
+     margin-bottom: 20px;
+}
+.input-group{
+     display: flex;
+     gap: 10px;
+}
+input{
+     flex:1;
+     padding: 10px;
+     border-radius: 8px;
+     border: 2px solid #ddd;
+     outline: none;
+}
+
+button{
+     padding: 10px,15px;
+     border: none;
+     background: #667eea;
+     color: white;
+     border-radius: 8px;
+     cursor: pointer;
+
+}
+
+button:hover{
+     background-color: #764ba2;
+}
+
+li{
+     background: #f9f9f2;
+     margin-top: 10px;
+     padding: 10px;
+     border-radius: 8px;
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+}
+
+.task-text{
+     flex: 1;
+     cursor: pointer;
+}
+.completed{
+     text-decoration: line-through;
+     color: gray;
+}
+.action button{
+     margin-left:5px ;
+     padding:5px 8px;
+     font-size: 12px;
+}
+.edit{
+     background:#f6ad55;
+     margin-right: 10px;
+}
+
+.delete {
+     background: #e53e3e; ;
+}
+
